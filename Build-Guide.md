@@ -7,11 +7,11 @@ on the GNU/Linux operating system.
 
 ## Getting the source code
 
-The official home of simavr is https://github.com/buserror-uk/simavr.  
-Stable releases are published as git repository tags (direct downloads are available at https://github.com/buserror-uk/simavr/tags).   
+The official home of simavr is https://github.com/buserror/simavr.  
+Stable releases are published as git repository tags (direct downloads are available at https://github.com/buserror/simavr/tags).   
 To clone a local copy of the repository, run
 
-> git clone git://github.com/buserror-uk/simavr.git
+> git clone git://github.com/buserror/simavr.git
 
 ## Software Dependencies
 
