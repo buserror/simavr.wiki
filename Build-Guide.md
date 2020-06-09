@@ -36,8 +36,9 @@ Note however that these are **not required** for a fully working simavr build
 simavr ’s build system relies on standard makefiles. The simplest compilation
 boils down to the usual
 
-> make
-> make install
+```shell
+make
+```
 
 As usual, there are several variables to allow configuration of the build procedure. The most important ones are described in the following section:
 
@@ -59,7 +60,9 @@ These variables may be set either directly in `Makefile.common`, or alternativel
 
 Installation is managed through the usual
 
-**make install**
+```shell
+sudo make install
+```
 
 The DESTDIR variable can be used in association with the PREFIX variable
 to create a simavr package. DESTDIR=/dest/dir PREFIX=/usr installs to
@@ -67,7 +70,9 @@ to create a simavr package. DESTDIR=/dest/dir PREFIX=/usr installs to
 
 For development, we built and installed simavr with the following procedure:
 
-```make clean
+```shell
+make clean
 make AVR_ROOT=/usr/avr CFLAGS="-O0 -Wall -Wextra -g -fPIC \
 -std=gnu99 -Wno-sign-compare -Wno-unused-parameter"
-make DESTDIR="/usr" install```
+make DESTDIR="/usr" install
+```
