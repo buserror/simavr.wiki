@@ -4,4 +4,4 @@ If you know of forks with added features or fixes that may be useful, add a shor
 
 Improved build documentation for Windows and Github Actions to build binaries automatically. https://github.com/maxgerhardt/simavr/
 
-Some new features, fixes and some early integration of Pull Requests and other peoples changes that never became PRs. https://github.com/gatk555/simavr/
+A "Getting started guide" (simplified documentation), some new features, fixes and some early integration of Pull Requests and other peoples changes that never became PRs. https://github.com/gatk555/simavr/
