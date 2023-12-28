@@ -15,9 +15,9 @@ To clone a local copy of the repository, run
 
 ## Software Dependencies
 
-`elfutils` is the only hard dependency at run-time. The name of this package
-may differ from distro to distro. For example, in Ubuntu the required package
-is called `libelf-dev`.
+`elfutils` is not a hard dependency but is highly recommended. The name of this package
+may differ from distro to distro. For example, in Ubuntu and other Debian derivatesthe required package
+is called `libelf-dev`.  Also `libdwarf-dev` (or equivalent) is recommended.
 
 At compile-time, simavr additionally requires `avr-libc` to complete its builtin AVR core definitions. It is assumed that further standard utilities (git, gcc or clang, make, etc . . . ) are already present.
 simavr has been tested with the following software versions:
